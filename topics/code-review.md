@@ -4,15 +4,15 @@
 
 ## Practitioner sources
 
-- 🟢 **[Stripe Minions](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents)** — 1,300+ agent PRs/week. Humans review every PR before merge. Agents have submission authority, not merge authority.
-- 🟢 **[Stripe Minions Part 2](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2)** — what they learned operating Minions in production
+- **[Stripe Minions](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents)** — 1,300+ agent PRs/week. Humans review every PR before merge. Agents have submission authority, not merge authority.
+- **[Stripe Minions Part 2](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2)** — what they learned operating Minions in production
 - **[Cursor — agents control their own computers](https://cursor.com/blog/agent-computer-use)** — 35% of merged PRs from cloud agents in isolated VMs
 - **[Block — AI-Assisted Development at Block](https://engineering.block.xyz/blog/ai-assisted-development-at-block)** — 95% adoption, RPI (Research → Plan → Implement) for complex work
 - **[OpenAI Codex — Harness engineering](https://openai.com/index/harness-engineering/)** — 1M LOC over 5 months with 0% manual code, 0% manual review (extreme case)
 
 ### Approval policy: which changes need a human
 
-- 🟢 **[Anthropic — How the Claude Code team does code review](https://claude.dev/blog/solving-code-review-at-anthropic/)** — Addy Osmani, Morgan Westlee Lunt, Qing Wang, 2026-10
+- **[Anthropic — How the Claude Code team does code review](https://claude.dev/blog/solving-code-review-at-anthropic/)** — Addy Osmani, Morgan Westlee Lunt, Qing Wang, 2026-10
   A written risk tier sets the number of human approvals: none for low risk once automated review and security checks are green, one for medium, two for high, and an agent's approval never counts as a person's. From June to September merged PRs more than doubled while the reverted share fell by more than 40%, and the post covers what broke, such as one PR going through 50+ review-and-fix rounds overnight.
   Tags: `review-tiers`, `auto-approval`, `review-md`
 

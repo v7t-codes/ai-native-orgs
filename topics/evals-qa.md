@@ -4,10 +4,10 @@
 
 ## Practitioner sources
 
-- 🟢 **[Hamel Husain — LLM Evals FAQ](https://hamel.dev/blog/posts/evals-faq/)** — distilled from teaching 700+ engineers and PMs. Start with error analysis, not infrastructure.
+- **[Hamel Husain — LLM Evals FAQ](https://hamel.dev/blog/posts/evals-faq/)** — distilled from teaching 700+ engineers and PMs. Start with error analysis, not infrastructure.
   Tags: `evals`, `practitioner-bylined`
 
-- 🟢 **[Hamel Husain — Your AI Product Needs Evals](https://hamel.dev/blog/posts/evals/)** — the case for eval-driven development with the Rechat case study
+- **[Hamel Husain — Your AI Product Needs Evals](https://hamel.dev/blog/posts/evals/)** — the case for eval-driven development with the Rechat case study
   Tags: `evals`, `eval-driven-development`
 
 - **[Hamel Husain — LLM-as-Judge guide](https://hamel.dev/blog/posts/llm-judge/)** — when to use LLM-as-judge, when not to, and how to validate the judge itself
@@ -27,7 +27,7 @@
 
 ### Coding-agent evals on your own codebase
 
-- 🟢 **[ServiceNow — Benchmarking Coding Agents on the Now Platform Codebase](https://www.servicenow.com/community/developer-blog/benchmarking-coding-agents-on-the-now-platform-codebase/ba-p/3617861)** — Chris Hinckley et al., 2026-11
+- **[ServiceNow — Benchmarking Coding Agents on the Now Platform Codebase](https://www.servicenow.com/community/developer-blog/benchmarking-coding-agents-on-the-now-platform-codebase/ba-p/3617861)** — Chris Hinckley et al., 2026-11
   About 34,000 graded attempts across 37 model/harness combinations on 200 tasks mined from merged PRs, run in sealed snapshots and graded by the engineers' own tests. A pairwise gap needs about 11.5 points after correction to be real, the top seven combos sat within 2.7 points while cost varied about 40x, and loading CLAUDE.md/AGENTS.md raised Opus 5.5 cost by 28-58% with no solve-rate gain.
   Tags: `evals`, `coding-agents`, `benchmarks`, `cost`
 

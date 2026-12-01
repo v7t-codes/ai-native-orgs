@@ -6,7 +6,7 @@
 
 ## Practitioner sources
 
-- 🟢 **[AI-Assisted Development at Block](https://engineering.block.xyz/blog/ai-assisted-development-at-block)** — Block Engineering
+- **[AI-Assisted Development at Block](https://engineering.block.xyz/blog/ai-assisted-development-at-block)** — Block Engineering
   Stage-1 (individual tools) → Stage-6 (autonomous outcomes) ladder, with adoption numbers per stage and the AI Champions org pattern that unblocked rollout. Also documents their RPI (Research → Plan → Implement) context-engineering technique for complex work.
   Tags: `org-rollout`, `metrics`, `maturity-ladder`, `context-engineering`
 

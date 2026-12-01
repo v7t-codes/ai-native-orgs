@@ -15,11 +15,11 @@
 
 ### Memory layers and org knowledge
 
-- 🟢 **[Anthropic — The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory)** — Lance Martin, 2026-11
+- **[Anthropic — The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory)** — Lance Martin, 2026-11
   Splits agent memory into four layers (transcripts, notes, maintained wikis, context injected at startup), adds offline "dreaming" passes that clean up notes, and measures each layer: on a 24-question merger test, Claude scored 87% using the wiki against 73% with search alone. The limits section is candid: a wrong note carries into every session, concurrent agents overwrote each other's work, and telling stronger models to save only failures cut their memory gains.
   Tags: `memory`, `context-engineering`, `evals`
 
-- 🟢 **[Meta — An Organizational Second Brain: Building an AI That Learns From Experts](https://engineering.fb.com/2026/09/02/ml-applications/organizational-second-brain-ai-learns-from-experts/)** — Shaurya Sengar et al., 2026-09
+- **[Meta — An Organizational Second Brain: Building an AI That Learns From Experts](https://engineering.fb.com/2026/09/02/ml-applications/organizational-second-brain-ai-learns-from-experts/)** — Shaurya Sengar et al., 2026-09
   A version-controlled knowledge layer of 200+ files with dependency links in frontmatter. Each expert correction goes through diagnosis, compilation, validation and expert review, then lands as a PR and joins the regression suite; splitting procedures from knowledge files cut tokens per turn by about 80%. Results come from one compliance domain and are self-reported, and the authors admit their first way of sorting feedback failed.
   Tags: `memory`, `knowledge-base`, `org-knowledge`
 
@@ -33,7 +33,7 @@
 
 ### Context files (AGENTS.md, CLAUDE.md)
 
-- 🟢 **[HumanLayer — Skill Issue: Harness Engineering for Coding Agents](https://www.humanlayer.dev/blog/skill-issue-harness-engineering-for-coding-agents)** — Kyle Mistele, 2026-03
+- **[HumanLayer — Skill Issue: Harness Engineering for Coding Agents](https://www.humanlayer.dev/blog/skill-issue-harness-engineering-for-coding-agents)** — Kyle Mistele, 2026-03
   A practical field guide to agent files, MCP, skills, subagents and hooks: keep CLAUDE.md under 60 lines and human-written, swap MCP servers for small CLIs, use subagents as context firewalls, and keep checks silent on success. It cites an ETH Zurich study of 138 agent files where LLM-generated ones hurt and cost 20%+ more, and lists what did not work (persona subagents, installing skills and MCP servers "just in case").
   Tags: `agents-md`, `claude-md`, `skills`, `hooks`
 

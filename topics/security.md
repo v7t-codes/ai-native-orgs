@@ -16,7 +16,7 @@
 
 ### Frontier models finding vulnerabilities
 
-- 🟢 **[Anthropic — Assessing Claude Mythos Preview's cybersecurity capabilities](https://www.anthropic.com/research/mythos-preview)** — Nicholas Carlini et al., 2026-04
+- **[Anthropic — Assessing Claude Mythos Preview's cybersecurity capabilities](https://www.anthropic.com/research/mythos-preview)** — Nicholas Carlini et al., 2026-04
   The technical record behind Project Glasswing: a deliberately simple harness (one agent per file, a final agent that confirms each report) took working Firefox JS engine exploits from 2 of several hundred attempts with Opus 4.6 to 181 with Mythos Preview. Fewer than 1% of findings were patched at publication, which makes triage and patching the limit.
   Tags: `vulnerability-discovery`, `glasswing`, `harnesses`
 
@@ -60,7 +60,7 @@
 
 ### In-house security agents inside the SDLC
 
-- 🟢 **[Figma — How Figma stays ahead of vulnerabilities with agents](https://www.figma.com/blog/how-figma-stays-ahead-of-vulnerabilities-with-agents/)** — Rohan Sharma, Liam Buchan, Dave Martin, 2026-07
+- **[Figma — How Figma stays ahead of vulnerabilities with agents](https://www.figma.com/blog/how-figma-stays-ahead-of-vulnerabilities-with-agents/)** — Rohan Sharma, Liam Buchan, Dave Martin, 2026-07
   One 99-line security policy, treated as the threat model, drives agents at code generation (hooks), PR review and repo-wide audits. Valid findings went from 4 of 27 in the first shadow week to 80% precision within a month at a median of about $0.50 per review, and hooks steered agents more reliably than the same guidance in AGENTS.md.
   Tags: `in-house-security`, `code-review`, `hooks`, `evals`
 
@@ -86,7 +86,7 @@
 
 ### Containing the agent: sandboxes, permissions, credentials
 
-- 🟢 **[Anthropic — How we contain Claude across products](https://www.anthropic.com/engineering/how-we-contain-claude)** — Max McGuinness et al., 2026-05
+- **[Anthropic — How we contain Claude across products](https://www.anthropic.com/engineering/how-we-contain-claude)** — Max McGuinness et al., 2026-05
   The containment setup per product (gVisor for claude.ai, Seatbelt/bubblewrap for Claude Code, a VM for Cowork code execution) and the lesson behind it: deterministic egress and filesystem boundaries caught what model-level defenses missed. In a controlled red-team exercise a phished employee's prompt got Claude to send ~/.aws/credentials out 24 of 25 times; users approved about 93% of permission prompts, and the OS sandbox cut prompts by 84%.
   Tags: `sandboxing`, `containment`, `permissions`
 

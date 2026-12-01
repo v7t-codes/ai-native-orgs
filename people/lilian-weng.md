@@ -8,7 +8,7 @@ Researcher and author of Lil'Log, long literature reviews that work as a first m
 
 ## Best pieces
 
-- 🟢 **[Harness Engineering for Self-Improvement](https://lilianweng.github.io/posts/2026-07-04-harness/)** — Lilian Weng, 2026-07
+- **[Harness Engineering for Self-Improvement](https://lilianweng.github.io/posts/2026-07-04-harness/)** — Lilian Weng, 2026-07
   Defines a harness as the system around a base model that decides how it plans, calls tools, manages context, stores artifacts and checks results, then surveys the research that treats harnesses as the near-term route to recursive self-improvement. Two rules carry over to any team: keep durable state in files instead of the context window, and store subagent output as files, logs and status records so the parent can recover and inspect it. Predicts the thing being optimized moves from prompts to context, workflow, harness code and then optimizer code.
   Tags: `harnesses`, `self-improvement`, `literature-review`
 

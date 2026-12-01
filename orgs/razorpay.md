@@ -6,7 +6,7 @@
 
 ## Practitioner sources
 
-- 🟢 **[Razorpay Engineers Built Slash. Slash Builds the Rest.](https://razorpay.com/blog/razorpay-engineers-built-slash-slash-builds-the-rest/)** — Prabu Ram, 2026-05
+- **[Razorpay Engineers Built Slash. Slash Builds the Rest.](https://razorpay.com/blog/razorpay-engineers-built-slash-slash-builds-the-rest/)** — Prabu Ram, 2026-05
   One agent, memory and toolchain shared across Slack, tickets and CI, with a reviewer made of subagents for bugs, security, code quality, design system, i18n and a pre-mortem. A repo counts as "Agent Ready" after clearing 80% across context, testing and CI/CD, shown on POD health dashboards, and the post admits the same agent gets very different results across repos.
   Tags: `harnesses`, `code-review`, `agent-readiness`
 

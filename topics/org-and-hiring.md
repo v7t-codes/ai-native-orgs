@@ -4,7 +4,7 @@
 
 ## Practitioner sources
 
-- 🟢 **[Tobi Lütke — "Reflexive AI usage is now a baseline expectation at Shopify"](https://x.com/tobi/status/1909251946235437514)** — set the cultural tone. Reframed review, hiring, and headcount: managers asking for new human talent must explain why the job can't be done by AI.
+- **[Tobi Lütke — "Reflexive AI usage is now a baseline expectation at Shopify"](https://x.com/tobi/status/1909251946235437514)** — set the cultural tone. Reframed review, hiring, and headcount: managers asking for new human talent must explain why the job can't be done by AI.
 - **[Will Larson — Building internal agents series](https://lethain.com/agents-series/)** — the management view of building AI capability inside an existing eng org
 - **[Gergely Orosz — When AI writes almost all code, what happens to software engineering?](https://newsletter.pragmaticengineer.com/p/when-ai-writes-almost-all-code-what)** — what changes for managers
 - **[Gergely Orosz — The grief when AI writes most of the code](https://blog.pragmaticengineer.com/the-grief-when-ai-writes-most-of-the-code/)** — the emotional/identity side, under-discussed
@@ -12,7 +12,7 @@
 
 ### Workforce data
 
-- 🟢 **[Anthropic — How employment is changing at Anthropic](https://www.anthropic.com/research/employment-at-anthropic)** — Nathan Wilmers et al., 2026-10
+- **[Anthropic — How employment is changing at Anthropic](https://www.anthropic.com/research/employment-at-anthropic)** — Nathan Wilmers et al., 2026-10
   First-party data on an AI-native workforce: the junior share of technical hires fell from 27% to 9%, and "meta-work" (building skills, plans and reviews for agents) rose from 10% of interactive sessions in fall 2025 to 22% in spring 2026. By August agents worked about 6x the hours of their human handlers, and the authors flag non-random adoption and business growth as possible sources of bias.
   Tags: `org-design`, `hiring`, `workforce`
 
@@ -26,7 +26,7 @@
 
 ### Hiring loops
 
-- 🟢 **[Anthropic — Designing AI-resistant technical evaluations](https://www.anthropic.com/engineering/AI-resistant-technical-evaluations)** — Tristan Hume, 2026-01
+- **[Anthropic — Designing AI-resistant technical evaluations](https://www.anthropic.com/engineering/AI-resistant-technical-evaluations)** — Tristan Hume, 2026-01
   A take-home that allows AI, given to about 1,000 candidates, is now on its third version because each model release caught up: by May 2025 over half of candidates would have done better delegating fully to Claude Code, and Opus 4.5 matched the best human in 2 hours. Version 3 uses novel Zachtronics-style puzzles with no debugging tools, so building your own tools becomes part of the signal.
   Tags: `hiring`, `interviews`, `ai-allowed`
 

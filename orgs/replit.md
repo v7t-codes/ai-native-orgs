@@ -6,7 +6,7 @@
 
 ## Practitioner sources
 
-- 🟢 **[Closing the loop: Evaluating and improving Replit Agent at scale](https://frontier.replit.com/evaluating-and-improving-agent-at-scale/)** — Daniel Furman et al., 2026-06
+- **[Closing the loop: Evaluating and improving Replit Agent at scale](https://frontier.replit.com/evaluating-and-improving-agent-at-scale/)** — Daniel Furman et al., 2026-06
   A full eval loop for a production agent: an offline benchmark (ViBench) built from production PRDs, A/B tests that track whether users shipped, clustering of failed runs (Telescope), and an optimization loop that drafts fixes for engineers to approve. It warns that lower cost in an A/B test can mean the agent quietly stopped doing useful work, admits some offline wins regressed real users, and gives no task counts or effect sizes.
   Tags: `evals`, `ab-testing`, `harnesses`, `self-improvement`
 

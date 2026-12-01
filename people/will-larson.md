@@ -8,14 +8,14 @@ Engineering leader (CTO at Imprint, ex-Calm, Stripe, Uber, Digg). Author of *An 
 
 ## Best pieces
 
-- 🟢 **[Building internal agents (series index)](https://lethain.com/agents-series/)** — Will Larson
+- **[Building internal agents (series index)](https://lethain.com/agents-series/)** — Will Larson
   The reference. A multi-part log of building Imprint's internal agent framework, weekly. Includes:
   - [Logging and debugability](https://lethain.com/agents-logging/)
   - [Adding support for Agent Skills](https://lethain.com/agents-skills/)
   - [Subagent support](https://lethain.com/agents-subagents/)
   - [Evals to validate workflows](https://lethain.com/agents-evals/)
   This is the closest thing to a real-time engineering manager's diary on building an agent.
-  Tags: `harnesses`, `agents-in-prod`, `engineering-management`, `must-read`
+  Tags: `harnesses`, `agents-in-prod`, `engineering-management`
 
 - **[Shipping 100+ PRs to production in a week](https://lethain.com/passing-100-prs-in-a-week/)** — Will Larson, 2026-11
   Traces how the bottleneck moved as he went from 5-10 to 115 merged PRs a week: deploys first, then stale docs, issue structure, orchestration, approvals and verification. He ends up seeing PR quality and verifiability as the real limit, and treats merged PRs per week as a number that raises questions without answering them.

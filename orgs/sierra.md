@@ -6,7 +6,7 @@
 
 ## Practitioner sources
 
-- 🟢 **[Pinecone: Harnessing the wisdom of the workforce](https://sierra.ai/blog/pinecone-harnessing-the-wisdom-of-the-workforce)** — Allen Chen, Tess Rosania, 2026-07
+- **[Pinecone: Harnessing the wisdom of the workforce](https://sierra.ai/blog/pinecone-harnessing-the-wisdom-of-the-workforce)** — Allen Chen, Tess Rosania, 2026-07
   Sierra's main harness post. A classifier reads each prompt and picks the repo, environment, harness (Codex or Claude Code), model and reasoning budget, and a proxy swaps in credentials so the agent never sees them. Workflows aged fast as models improved, so the team moved to building primitives; 96% of engineering now uses it.
   Tags: `harnesses`, `routing`, `internal-agents`
 

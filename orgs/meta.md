@@ -6,11 +6,11 @@
 
 ## Practitioner sources
 
-- 🟢 **[How Meta Built Forum With AI-Native Engineering](https://engineering.fb.com/2026/10/15/ml-applications/how-meta-built-forum-ai-native-engineering/)** — Shengbo Guo et al., 2026-10
+- **[How Meta Built Forum With AI-Native Engineering](https://engineering.fb.com/2026/10/15/ml-applications/how-meta-built-forum-ai-native-engineering/)** — Shengbo Guo et al., 2026-10
   A small team reached core feature parity with Facebook Groups in eight weeks, and a task only counted as done once tests and visual checks passed inside the agent loop. The harness has five parts (rules, skills, agents, commands, hooks), and the main failure was the agent losing its place in the app until it could read the live view hierarchy.
   Tags: `harnesses`, `verification`, `hooks`
 
-- 🟢 **[An Organizational Second Brain: Building an AI That Learns From Experts](https://engineering.fb.com/2026/09/02/ml-applications/organizational-second-brain-ai-learns-from-experts/)** — Shaurya Sengar et al., 2026-09
+- **[An Organizational Second Brain: Building an AI That Learns From Experts](https://engineering.fb.com/2026/09/02/ml-applications/organizational-second-brain-ai-learns-from-experts/)** — Shaurya Sengar et al., 2026-09
   A version-controlled knowledge layer of 200+ files with dependency frontmatter, plus a four-phase loop (diagnosis, compilation, validation, expert review) that turns an expert's correction into a linted, replayed, regression-tested PR. Splitting procedures out of the knowledge files cut tokens per turn by around 80%, and the team admits its first way of sorting feedback failed.
   Tags: `memory`, `knowledge-layer`, `evals`
 

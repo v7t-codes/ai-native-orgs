@@ -34,7 +34,7 @@ STORY-001 missed Ramp Glass, Ramp's internal AI workspace, and Dojo, its Git-bac
 ## Acceptance Criteria
 
 - [x] Every number in the new entries appears in the primary source it cites
-- [x] Entry format and 🟢 limit (3 per file) from CONTRIBUTING.md respected
+- [x] Entry format and must-read limit (3 per file) from CONTRIBUTING.md respected
 - [x] New URLs resolve (the X article read in a browser; ramp.com returns 200)
 - [x] No confidential or engagement-specific content
 

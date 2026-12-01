@@ -15,11 +15,11 @@
 
 ### Whole-system rewrites
 
-- 🟢 **[Bun — Rewriting Bun in Rust](https://bun.com/blog/bun-in-rust)** — Jarred Sumner, 2026-07
+- **[Bun — Rewriting Bun in Rust](https://bun.com/blog/bun-in-rust)** — Jarred Sumner, 2026-07
   About 1M lines moved from Zig to Rust in 11 days (~$165k at API pricing), with Bun's language-independent TypeScript test suite as the referee. Each task had one implementer, two adversarial reviewers and one fixer, and the post is open about the costs: 19 known regressions (each fixed) and new rules after agents stubbed functions and ran git stash/reset.
   Tags: `rewrite`, `rust`, `verification-first`, `adversarial-review`
 
-- 🟢 **[GitHub — Migrating the GitHub Copilot runtime to Rust, using Copilot](https://github.blog/ai-and-ml/generative-ai/migrating-the-github-copilot-runtime-to-rust-using-copilot/)** — Stephen Toub, 2026-09
+- **[GitHub — Migrating the GitHub Copilot runtime to Rust, using Copilot](https://github.blog/ai-and-ml/generative-ai/migrating-the-github-copilot-runtime-to-rust-using-copilot/)** — Stephen Toub, 2026-09
   The incremental, in-place counterpart to Bun: 128 port PRs over ~14.5 weeks while 135 releases shipped from main, with existing E2E tests gating every merge and each PR deleting the old code in the same change. The failure list shows what conformance tests miss, such as an agent applying a schema-break waiver to a PR that had dropped an SDK method, and one parallel session merging another session's worktree changes.
   Tags: `rewrite`, `rust`, `incremental-migration`, `verification-first`
 
@@ -33,7 +33,7 @@
 
 ### App and framework rebuilds
 
-- 🟢 **[Shopify — How we rebuilt the Shopify app in 12 weeks](https://shopify.engineering/shopify-app-rebuild)** — Remi Vanhee, 2026-11
+- **[Shopify — How we rebuilt the Shopify app in 12 weeks](https://shopify.engineering/shopify-app-rebuild)** — Remi Vanhee, 2026-11
   About 30 engineers in pairs rebuilt a 300+ screen app in 12 weeks by building the feedback loop first: device-free business logic and a CLI that loads screens in milliseconds. Written specs went stale almost at once, so the running legacy app became the spec, and an agent turned each day's review comments into updates to skills and Architecture.md; Android P50 launch fell from 1.71s to 0.87s.
   Tags: `rewrite`, `mobile`, `verification-first`, `skills`
 

@@ -8,7 +8,7 @@ Co-founder & CTO of Honeycomb. The most consistent observability and on-call voi
 
 ## Best pieces
 
-- 🟢 **[Honeycomb 10 Year Manifesto: Observability in a World of AI](https://www.honeycomb.io/blog/honeycomb-10-year-manifesto-part-1)** — Charity Majors + Christine Yen, 2026
+- **[Honeycomb 10 Year Manifesto: Observability in a World of AI](https://www.honeycomb.io/blog/honeycomb-10-year-manifesto-part-1)** — Charity Majors + Christine Yen, 2026
   Looking back at what Honeycomb said 10 years ago, what seemed radical, and what's still true now that AI is here. The high-cardinality-and-context argument applies doubly to agent systems.
   Tags: `observability`, `engineering-culture`
 

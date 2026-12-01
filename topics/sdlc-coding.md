@@ -12,11 +12,11 @@
 
 ## Practitioner sources
 
-- 🟢 **[Karpathy — "80% agent coding and 20% edits+touchups"](https://x.com/karpathy/status/2015883857489522876)** — Andrej Karpathy, 2026-01
+- **[Karpathy — "80% agent coding and 20% edits+touchups"](https://x.com/karpathy/status/2015883857489522876)** — Andrej Karpathy, 2026-01
   The cultural inflection — going from 80/20 manual+autocomplete to 80/20 agent coding. Spawned a derivative CLAUDE.md repo with 100K+ stars.
   Tags: `cultural-inflection`, `claude-code`
 
-- 🟢 **[Boris Cherny — Vanilla Claude Code setup](https://x.com/bcherny/status/2007179832300581177)** — Boris Cherny (Anthropic, Claude Code creator)
+- **[Boris Cherny — Vanilla Claude Code setup](https://x.com/bcherny/status/2007179832300581177)** — Boris Cherny (Anthropic, Claude Code creator)
   Counter-thesis: simpler is better. Single CLAUDE.md per repo, slash commands for inner loops, Plan mode → auto-accept edits, Opus 4.5 with thinking. No fancy harness, no orchestration.
   Tags: `claude-code`, `simplicity`
 
@@ -30,7 +30,7 @@
 
 ### Software factories at company scale
 
-- 🟢 **[Augment Code — Beyond AI Coding Agents: How We Built Augment's Software Factory](https://www.augmentcode.com/blog/beyond-ai-coding-agents-how-we-built-augments-software-factory)** — Akshay Utture, 2026-09
+- **[Augment Code — Beyond AI Coding Agents: How We Built Augment's Software Factory](https://www.augmentcode.com/blog/beyond-ai-coding-agents-how-we-built-augments-software-factory)** — Akshay Utture, 2026-09
   Seven agents cover the path from project to incident (Project Builder through Incident Investigator), deployed in the order the bottlenecks showed up, and human touchpoints per PR fell from roughly 10-15 to three. Median time to merge went from 11.2h to 3.1h and 14-day reverts from 1.9% to 0.4%, and the author frames it as a longitudinal case study with the Opus 4.5 rollout as a confounder.
   Tags: `software-factory`, `metrics`, `human-gates`
 

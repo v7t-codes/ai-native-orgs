@@ -54,7 +54,7 @@ The repo was last refreshed in May 2026. Since then several important pieces hav
 
 ## Technical Notes
 
-- Markdown only. Entry format and must-read limits (≤3 🟢 per file) per CONTRIBUTING.md
+- Markdown only. Entry format and must-read limits (≤3 per file) per CONTRIBUTING.md
 - Cross-link resources in orgs/, people/ and topics/ where they belong in more than one place
 - X posts: cite the canonical `x.com/<handle>/status/<id>` URL
 

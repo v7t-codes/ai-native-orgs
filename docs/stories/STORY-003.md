@@ -46,7 +46,7 @@ Requested by the maintainer on 2026-11-26:
 - [x] Every new entry uses the CONTRIBUTING.md format (title, URL, author, YYYY-MM, specific why-it-matters, tags)
 - [x] Every new URL was opened and its author, date and any quoted number checked against the page itself (X posts against the post)
 - [x] Vendor-run benchmarks and product launches are tagged `borderline` with the reason
-- [x] At most 3 🟢 per file
+- [x] At most 3 must-reads per file
 - [x] Each person's current role is checked (for example Lilian Weng's move from Thinking Machines)
 - [x] All new and changed links resolve (200, or read in a browser when bot-blocked)
 - [x] No confidential or engagement-specific content (repo is public)

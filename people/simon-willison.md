@@ -8,9 +8,9 @@ Co-creator of Django, prolific blogger, and probably the most consistent practit
 
 ## Best pieces
 
-- 🟢 **[Agentic Engineering Patterns (guide)](https://simonwillison.net/guides/agentic-engineering-patterns/)** — Simon Willison, 2026
+- **[Agentic Engineering Patterns (guide)](https://simonwillison.net/guides/agentic-engineering-patterns/)** — Simon Willison, 2026
   Multi-chapter guide on coding practices for agentic engineering — Claude Code, Codex, etc. Loose homage to *Design Patterns: Elements of Reusable Object-Oriented Software*. Chapters include "Writing code is cheap now," "Hoard things you know how to do," and chapters on cognitive debt and custom interactive explanations.
-  Tags: `patterns`, `practitioner-bylined`, `must-read`
+  Tags: `patterns`, `practitioner-bylined`
 
 - **[Writing about Agentic Engineering Patterns](https://simonwillison.net/2026/Feb/23/agentic-engineering-patterns/)** — Simon Willison
   The launch post explaining why he started the series and what shape it's taking.

@@ -6,11 +6,11 @@
 
 ## Practitioner sources
 
-- 🟢 **[2x – nine months later: We did it](https://ideas.fin.ai/p/2x-nine-months-later)** — Darragh Curran, 2026-04
+- **[2x – nine months later: We did it](https://ideas.fin.ai/p/2x-nine-months-later)** — Darragh Curran, 2026-04
   The clearest org-scale account of running on one metric: merged PRs divided by all R&D headcount, from IC engineers to the VP of product design. It reports the side effects next to the win: static-analysis code quality fell as AI use grew, with only an early sign of recovery, and the top 5% of engineers produce more than 6x the median.
   Tags: `metrics`, `org-rollout`, `code-quality`
 
-- 🟢 **[AI is approving our pull requests: Here's how we made it safe](https://ideas.fin.ai/p/ai-is-approving-our-pull-requests)** — Kesha, Niamh Young, 2026-04
+- **[AI is approving our pull requests: Here's how we made it safe](https://ideas.fin.ai/p/ai-is-approving-our-pull-requests)** — Kesha, Niamh Young, 2026-04
   How an AI reviewer was allowed to approve PRs with no human: review splits into independent sub-agents (problem statement, diff-to-intent, safety, logic, best practices), large PRs go back to be split, every decision is logged, and auditors came in early. 497 PRs went through fully autonomously in the first four weeks, and AI-authored backend code had a 0.53% revert rate against 5.39% for human-authored code.
   Tags: `code-review`, `auto-approval`, `compliance`
 

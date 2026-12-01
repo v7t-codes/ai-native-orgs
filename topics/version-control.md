@@ -12,11 +12,11 @@
 
 ## Practitioner sources
 
-- 🟢 **[Anthropic — Redesigning source control at Anthropic](https://www.anthropic.com/engineering/redesigning-source-control)** — Nick G. and the Anthropic source control team, 2026-10
+- **[Anthropic — Redesigning source control at Anthropic](https://www.anthropic.com/engineering/redesigning-source-control)** — Nick G. and the Anthropic source control team, 2026-10
   Merges grew from ~2,500 a day in May 2026 to 30,000+ in September, with 25M CI checkouts a day, and git mirrors could not keep up. A seven-person team built Scion, an always-online server-side changeset VCS, and moved the monorepo off git in five months; CI checkouts went from minutes to seconds.
   Tags: `version-control`, `monorepo`, `ci`, `scale`
 
-- 🟢 **[OpenAI — Scaling Git at OpenAI](https://openai.com/index/scaling-git-at-openai/)** — Aaron Friel, Taylor Blau, Ted Nyman, 2026-11
+- **[OpenAI — Scaling Git at OpenAI](https://openai.com/index/scaling-git-at-openai/)** — Aaron Friel, Taylor Blau, Ted Nyman, 2026-11
   OpenAI's answer to the same problem: keep git on the wire and rebuild the backend as Pando. Commits landed on master grew 1,378% from Q1 2024 to Q3 2026 and the old system's reliability at times fell below 90%; Pando cut median push latency nearly 5x and once served 57 TB of packs in an hour, over 99% from local disk cache. The rejected designs (three-phase commit, a shared WAL) are shown as synthetic models.
   Tags: `version-control`, `git`, `scale`, `formal-methods`
 

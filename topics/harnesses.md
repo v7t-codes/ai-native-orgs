@@ -13,9 +13,9 @@
 
 ## Practitioner sources
 
-- 🟢 **[Anthropic — Effective harnesses for long-running agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents)** — the canonical primitives
-- 🟢 **[OpenAI — Harness engineering: leveraging Codex in an agent-first world](https://openai.com/index/harness-engineering/)** — engineer-bylined, 1M LOC / 0% manual code over 5 months
-- 🟢 **[Ramp Labs — Latent Briefing](https://x.com/RampLabs/status/2042660310851449223)** — KV cache compaction for multi-agent context sharing
+- **[Anthropic — Effective harnesses for long-running agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents)** — the canonical primitives
+- **[OpenAI — Harness engineering: leveraging Codex in an agent-first world](https://openai.com/index/harness-engineering/)** — engineer-bylined, 1M LOC / 0% manual code over 5 months
+- **[Ramp Labs — Latent Briefing](https://x.com/RampLabs/status/2042660310851449223)** — KV cache compaction for multi-agent context sharing
 - **[Anthropic — Scaling Managed Agents](https://www.anthropic.com/engineering/managed-agents)** — operational primitives at fleet scale
 - **[Anthropic — Harness design for long-running application development](https://www.anthropic.com/engineering/harness-design-long-running-apps)** — companion to the long-running-agents post
 - **[Latent Space — Extreme Harness Engineering interview with Ryan Lopopolo](https://www.latent.space/p/harness-eng)** — the longer-form version of the OpenAI Codex story

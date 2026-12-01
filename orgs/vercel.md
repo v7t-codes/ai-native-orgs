@@ -6,7 +6,7 @@
 
 ## Practitioner sources
 
-- 🟢 **[AGENTS.md outperforms skills in our agent evals](https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals)** — Jude Gao, 2026-01
+- **[AGENTS.md outperforms skills in our agent evals](https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals)** — Jude Gao, 2026-01
   One of the few controlled evals on how to give agents project knowledge: an 8KB docs index in AGENTS.md hit 100% on Next.js 16 APIs absent from training data. Skills peaked at 79% with explicit instructions and were never invoked in 56% of cases, and small changes in instruction wording changed what the agent missed.
   Tags: `agents-md`, `skills`, `evals`
 

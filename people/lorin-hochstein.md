@@ -7,9 +7,9 @@ Resilience engineer (Airbnb, ex-Netflix). Writes one of the few critical voices 
 
 ## Best pieces
 
-- 🟢 **[Lots of AI SRE, no AI Incident Management](https://surfingcomplexity.blog/2026/02/14/lots-of-ai-sre-no-ai-incident-management/)** — Lorin Hochstein, 2026-02
+- **[Lots of AI SRE, no AI Incident Management](https://surfingcomplexity.blog/2026/02/14/lots-of-ai-sre-no-ai-incident-management/)** — Lorin Hochstein, 2026-02
   The missing critical voice. Reviews PagerDuty SRE Agents, Datadog Bits AI SRE, incident.io AI SRE, Microsoft Azure SRE Agent, Rootly AI SRE, Cleric, Resolve.ai, Anyshift.io, RunWhen — and argues these tools do automated diagnostics + maybe remediation, but **the core of SRE work is coordination**, not detection. An effective AI incident manager would need to model responder mental states and proactively re-establish common ground when responders are stuck. Nothing on the market does that.
-  Tags: `ai-sre`, `incident-management`, `practitioner-bylined`, `must-read`
+  Tags: `ai-sre`, `incident-management`, `practitioner-bylined`
 
 ## Why he matters here
 

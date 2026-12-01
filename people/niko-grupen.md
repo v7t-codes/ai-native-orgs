@@ -8,7 +8,7 @@ ML engineer at Harvey (legal AI). Co-author of Harvey's post-training research, 
 
 ## Best pieces
 
-- 🟢 **[Training a Legal Agent With Applied Compute](https://www.harvey.ai/blog/training-a-legal-agent-with-applied-compute)** — Niko Grupen, Julio Pereyra, Gabe Pereyra, Rhythm Garg, Jacob Phillips, Raymond Feng, 2026-06
+- **[Training a Legal Agent With Applied Compute](https://www.harvey.ai/blog/training-a-legal-agent-with-applied-compute)** — Niko Grupen, Julio Pereyra, Gabe Pereyra, Rhythm Garg, Jacob Phillips, Raymond Feng, 2026-06
   The full stack behind one RL result: grader checks against frontier-model consensus, criteria batching that cut grading cost 40x, harness fixes, compaction, then full-parameter RL on GLM-5.1. Rubric pass rate rose from 0.853 to 0.913 on Harvey's Legal Agent Benchmark (LAB). The trained model made fewer, more targeted tool calls (104 to 42 on one shown task).
   Tags: `post-training`, `rl`, `graders`
 

@@ -8,7 +8,7 @@ Engineer at Anthropic. Writes about context engineering and agent memory, and me
 
 ## Best pieces
 
-- 🟢 **[The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory)** — Lance Martin, 2026-11
+- **[The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory)** — Lance Martin, 2026-11
   Splits agent memory into four layers (transcripts, notes, maintained wikis, context injected at startup) plus offline "dreaming" passes that clean up notes, and measures each: on a ~350k-file corpus, wiki plus search scored 61% against 53% for search alone. Honest on limits: a wrong note carries into every session, and concurrent agents overwrote each other's work.
   Tags: `memory`, `context-engineering`, `evals`
 

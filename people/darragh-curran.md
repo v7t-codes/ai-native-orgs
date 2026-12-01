@@ -7,7 +7,7 @@ CTO of Intercom (Fin). Writes the first-person account of Intercom running all o
 
 ## Best pieces
 
-- 🟢 **[2x – nine months later: We did it](https://ideas.fin.ai/p/2x-nine-months-later)** — Darragh Curran, 2026-04
+- **[2x – nine months later: We did it](https://ideas.fin.ai/p/2x-nine-months-later)** — Darragh Curran, 2026-04
   The clearest org-scale account of running on one metric: merged PRs divided by all R&D headcount, from IC engineers to the VP of product design. It reports the side effects next to the win: static-analysis code quality fell as AI use grew, with only an early sign of recovery, and the top 5% of engineers produce more than 6x the median.
   Tags: `metrics`, `org-rollout`, `code-quality`
 

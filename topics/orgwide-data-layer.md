@@ -18,11 +18,11 @@ If your eng team is being asked "why can't our internal AI answer questions abou
 - **[Introducing Rippling AI](https://www.rippling.com/blog/introducing-rippling-ai)** — the architecture argument
 - **[Glean blog](https://www.glean.com/blog)** — generally substantive on indexing and retrieval for the enterprise
 
-- 🟢 **[Meta — An Organizational Second Brain: Building an AI That Learns From Experts](https://engineering.fb.com/2026/09/02/ml-applications/organizational-second-brain-ai-learns-from-experts/)** — Shaurya Sengar et al., 2026-09
+- **[Meta — An Organizational Second Brain: Building an AI That Learns From Experts](https://engineering.fb.com/2026/09/02/ml-applications/organizational-second-brain-ai-learns-from-experts/)** — Shaurya Sengar et al., 2026-09
   A version-controlled knowledge layer of 200+ files in a strict taxonomy, with depends_on and referenced_by frontmatter forming a dependency graph. A four-phase loop (diagnosis, compilation, validation, expert review) turns an expert's correction into a linted, replayed, regression-tested PR, and separating procedures from knowledge files cut tokens per turn by around 80%.
   Tags: `knowledge-layer`, `expert-feedback`, `version-control`
 
-- 🟢 **[Anthropic — The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory)** — Lance Martin, 2026-11
+- **[Anthropic — The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory)** — Lance Martin, 2026-11
   Splits agent memory into transcripts, notes, maintained representations such as wikis, and context injected at startup, then measures each layer. On a ~350k-file corpus, a maintained wiki plus search scored 61% against 53% for search alone, a direct data point for the wiki-or-search question below; an incorrect note can carry into every session, and concurrent agents overwrote each other's work.
   Tags: `memory`, `knowledge-layer`, `evals`
 

@@ -8,7 +8,7 @@ Worked on Claude Code at Anthropic until October 2026 and joined OpenAI in Novem
 
 ## Best pieces
 
-- 🟢 **[Lessons from Building Claude Code: How We Use Skills](https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills/)** — Thariq Shihipar, 2026-06
+- **[Lessons from Building Claude Code: How We Use Skills](https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills/)** — Thariq Shihipar, 2026-06
   How Anthropic runs hundreds of internal skills: nine categories, a "gotchas" section as the most valuable part, and a marketplace with no central owner where skills start in a sandbox folder and move in by PR once they gain traction. Verification skills had the most measurable impact, and a PreToolUse hook logs skill use across the company to find popular skills and ones that under-trigger.
   Tags: `skills`, `harnesses`, `practitioner-bylined`
 

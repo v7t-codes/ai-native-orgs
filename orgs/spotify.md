@@ -6,7 +6,7 @@
 
 ## Practitioner sources
 
-- 🟢 **[Background Coding Agents: Predictable Results Through Strong Feedback Loops (Honk, Part 3)](https://engineering.atspotify.com/2025/12/feedback-loops-background-coding-agents-part-3)** — Max Charas, Marc Bruggmann, 2025-12
+- **[Background Coding Agents: Predictable Results Through Strong Feedback Loops (Honk, Part 3)](https://engineering.atspotify.com/2025/12/feedback-loops-background-coding-agents-part-3)** — Max Charas, Marc Bruggmann, 2025-12
   The verification design behind Honk: verifiers switch on based on repo contents, sit behind MCP so the agent cannot see the underlying tool, and run in a stop hook before any PR opens. An LLM judge that reads the diff and the prompt vetoes about a quarter of sessions and the agent corrects itself about half the time, though the team has not yet built evals for the judge.
   Tags: `verification`, `background-agents`, `hooks`
 

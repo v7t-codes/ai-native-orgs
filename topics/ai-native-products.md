@@ -6,7 +6,7 @@ This page is intentionally smaller than the eng-internal sections — most of th
 
 ## Practitioner sources
 
-- 🟢 **[Cognition — Multi-Agents: What's Actually Working](https://cognition.com/blog/multi-agents-working)** — Walden Yan, 2026-04
+- **[Cognition — Multi-Agents: What's Actually Working](https://cognition.com/blog/multi-agents-working)** — Walden Yan, 2026-04
   The follow-up to "Don't Build Multi-Agents" from inside Devin: writes stay single-threaded and extra agents add intelligence, such as a clean-context reviewer (Devin Review catches about 2 bugs per PR, roughly 58% severe) and a "smart friend" setup that pairs the fast SWE-1.5 model with Sonnet 4.5 as a planning tool. Enterprise Devin usage grew about 8x over 6 months, and the post lists failures that remain, such as child agents not reporting back to the manager by default.
   Tags: `multi-agent`, `agent-architecture`, `devin`
 

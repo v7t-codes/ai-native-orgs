@@ -6,7 +6,7 @@
 
 ## Practitioner sources
 
-- 🟢 **[Towards Self-Verifying Domain Agents](https://effectiveailabs.com/blog/self-verifying-domain-agents)** — Parthav Shergill, 2026-04
+- **[Towards Self-Verifying Domain Agents](https://effectiveailabs.com/blog/self-verifying-domain-agents)** — Parthav Shergill, 2026-04
   RSL (Rating Specification Language) is a typed, compiled language for insurance premium rating whose compiler checks domain facts: coverage subsets, lookup keys against the actual rate tables, every step connected to the output, dollar units, and a rate-manual citation on every step. The agent's Python failures were silent ones, such as a "25" vs "025" key that zeroed a coverage line, opaque enum codes hallucinated differently on each run (two runs agreed on 1 of 5) and correction code never called, which cost 73 minutes and 115 debug commands without being found. Limits: one small 43-step rater, six test policies and the company's own experiment.
   Tags: `verification`, `compilers`, `domain-agents`, `insurance`
 
