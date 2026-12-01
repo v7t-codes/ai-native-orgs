@@ -7,7 +7,7 @@ Distinguished Engineer at Thoughtworks. Writes on martinfowler.com about using c
 
 ## Best pieces
 
-- 🟢 **[Harness engineering for coding agent users](https://martinfowler.com/articles/harness-engineering.html)** — Birgitta Böckeler, 2026-04
+- **[Harness engineering for coding agent users](https://martinfowler.com/articles/harness-engineering.html)** — Birgitta Böckeler, 2026-04
   Gives people who use coding agents a working vocabulary: feedforward guides (AGENTS.md, skills, LSP, MCP) and feedback sensors (ArchUnit, ESLint, Semgrep, mutation testing), split into computational and inferential controls. She is plain about the limits: the behaviour harness is still unsolved, AI-generated tests are "not good enough yet", and legacy codebases are the hardest to harness.
   Tags: `harnesses`, `guides-and-sensors`, `practitioner-bylined`
 

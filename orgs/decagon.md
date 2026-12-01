@@ -6,7 +6,7 @@
 
 ## Practitioner sources
 
-- 🟢 **[Why off-policy training isn't enough: SFT, RL, and the limits of imitation](https://decagon.ai/blog/why-off-policy-training-isnt-enough)** — Cyrus Asgari, 2026-03
+- **[Why off-policy training isn't enough: SFT, RL, and the limits of imitation](https://decagon.ai/blog/why-off-policy-training-isnt-enough)** — Cyrus Asgari, 2026-03
   A conversation classifier distilled from a frontier teacher scored well but had to be retrained whenever a customer changed its category definitions. The team built a steerability benchmark (swap the definitions and check whether predictions move with them), then trained in sequence: SFT for reasoning structure, on-policy distillation to close the train-inference gap, and RL on the verifiable label. RL straight from the base model converged slower and worse, and self-distillation with the answer given lowered accuracy. No headline numbers are published.
   Tags: `post-training`, `distillation`, `rl`
 

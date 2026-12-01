@@ -6,11 +6,11 @@
 
 ## Practitioner sources
 
-- 🟢 **[Migrating the GitHub Copilot runtime to Rust, using Copilot](https://github.blog/ai-and-ml/generative-ai/migrating-the-github-copilot-runtime-to-rust-using-copilot/)** — Stephen Toub (Microsoft), 2026-09
+- **[Migrating the GitHub Copilot runtime to Rust, using Copilot](https://github.blog/ai-and-ml/generative-ai/migrating-the-github-copilot-runtime-to-rust-using-copilot/)** — Stephen Toub (Microsoft), 2026-09
   An in-place, step-by-step agent port of a production runtime over about 14.5 weeks and 128 PRs, with existing E2E tests gating every merge and a rule that agents may not change those tests without consent. The failure list is the useful part: an agent applied a waiver label to a PR that had dropped an SDK method, and one parallel session merged another session's worktree changes into its own.
   Tags: `legacy-modernization`, `multi-agent`, `testing`
 
-- 🟢 **[Building Git infrastructure for agent-scale development](https://github.blog/engineering/architecture-optimization/building-git-infrastructure-for-agent-scale-development/)** — Brian Celenza, 2026-10
+- **[Building Git infrastructure for agent-scale development](https://github.blog/engineering/architecture-optimization/building-git-infrastructure-for-agent-scale-development/)** — Brian Celenza, 2026-10
   Agent write volume broke the assumptions in GitHub's replicated Spokes design, where a push is as slow as the slowest of five replicas. The new design keeps durable data in Azure Blob and runs compute on cache-backed workers, and it gave up to 35x write throughput in benchmarks, with no production timeline yet.
   Tags: `version-control`, `infrastructure`, `scale`
 

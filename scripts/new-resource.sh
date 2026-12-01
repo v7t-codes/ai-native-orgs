@@ -34,7 +34,7 @@ cat > "$FILE" <<EOF
 
 ## Practitioner sources
 
-- 🟢 **[Title](URL)** — Author, Year-MM
+- **[Title](URL)** — Author, Year-MM
   Why this matters — name the *specific practitioner insight*, not generic praise.
   Tags: \`tag1\`, \`tag2\`
 

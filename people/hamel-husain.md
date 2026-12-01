@@ -8,11 +8,11 @@ Independent ML engineer and consultant. Probably the most-cited practitioner on 
 
 ## Best pieces
 
-- 🟢 **[LLM Evals: Everything You Need to Know (FAQ)](https://hamel.dev/blog/posts/evals-faq/)** — Hamel Husain + Shreya Shankar, 2026-01
+- **[LLM Evals: Everything You Need to Know (FAQ)](https://hamel.dev/blog/posts/evals-faq/)** — Hamel Husain + Shreya Shankar, 2026-01
   Distilled from teaching 700+ engineers and PMs. Start with error analysis, not infrastructure. Spend 30 min manually reviewing 20–50 LLM outputs whenever you make significant changes. The reference for "where do I start with evals?"
-  Tags: `evals`, `practitioner-bylined`, `must-read`
+  Tags: `evals`, `practitioner-bylined`
 
-- 🟢 **[Your AI Product Needs Evals](https://hamel.dev/blog/posts/evals/)** — Hamel Husain
+- **[Your AI Product Needs Evals](https://hamel.dev/blog/posts/evals/)** — Hamel Husain
   The case for eval-driven development. Real-world Rechat case study, with the eval-and-curation loop at the center of the system.
   Tags: `evals`, `eval-driven-development`
 

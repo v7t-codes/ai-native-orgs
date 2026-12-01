@@ -14,7 +14,7 @@ The list began as background reading for an Accel Founder Connect roundtable on 
 | [`orgs/`](orgs/) | company or lab | everything one organization has published |
 | [`people/`](people/) | practitioner | one author's work across companies |
 
-A piece appears in every file it belongs to. An Anthropic post on harnesses is listed in `orgs/anthropic.md`, in its author's file and in `topics/harnesses.md`. 🟢 marks a must-read, at most three per file. Entries tagged `borderline` are vendor benchmarks or launch posts kept for a stated reason.
+A piece appears in every file it belongs to. An Anthropic post on harnesses is listed in `orgs/anthropic.md`, in its author's file and in `topics/harnesses.md`. Entries tagged `borderline` are vendor benchmarks or launch posts kept for a stated reason.
 
 ## Reading path
 
@@ -138,7 +138,7 @@ An entry is written by someone doing the work and carries at least one specific:
 
 ## Contributing
 
-[CONTRIBUTING.md](CONTRIBUTING.md) has the entry format, the must-read rule and the PR rules. To flag an entry below the bar, open an issue with the `corpo` label.
+[CONTRIBUTING.md](CONTRIBUTING.md) has the entry format and the PR rules. To flag an entry below the bar, open an issue with the `corpo` label.
 
 ## License
 

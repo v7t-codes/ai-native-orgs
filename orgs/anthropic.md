@@ -10,7 +10,7 @@
 
 See also: [Harnesses](../topics/harnesses.md), [Legacy modernization](../topics/legacy-modernization.md)
 
-- 🟢 **[Effective harnesses for long-running agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents)** — Anthropic Engineering
+- **[Effective harnesses for long-running agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents)** — Anthropic Engineering
   The canonical primitives — initializer agent, session-to-session progress files, init.sh + claude-progress.txt + JSON feature lists, baseline git commits. If you're designing a harness for work that spans hours or days, this is the framework most teams converge on.
   Tags: `harnesses`, `agent-architecture`
 
@@ -62,7 +62,7 @@ See also: [Code review](../topics/code-review.md), [SDLC and coding](../topics/s
 
 See also: [Version control](../topics/version-control.md), [Reliability](../topics/reliability.md)
 
-- 🟢 **[Redesigning source control at Anthropic](https://www.anthropic.com/engineering/redesigning-source-control)** — Nick G. et al. (source control team), 2026-10
+- **[Redesigning source control at Anthropic](https://www.anthropic.com/engineering/redesigning-source-control)** — Nick G. et al. (source control team), 2026-10
   Merges grew from about 2,500 a day in May 2026 to over 30,000 by September and git mirrors could not keep up, so a seven-person team built Scion, a server-side changeset VCS, and moved the monorepo off git. They could not reproduce the usual global merge-queue lock at this scale and invested in post-merge and pre-deploy testing instead.
   Tags: `version-control`, `infrastructure`, `ci`
 
@@ -74,7 +74,7 @@ See also: [Version control](../topics/version-control.md), [Reliability](../topi
 
 See also: [Memory and context](../topics/memory-and-context.md)
 
-- 🟢 **[The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory)** — Lance Martin, 2026-11
+- **[The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory)** — Lance Martin, 2026-11
   Splits agent memory into four layers (transcripts, notes, maintained wikis, context injected at startup) plus offline "dreaming" passes that clean up notes, and measures each: on a ~350k-file corpus, wiki plus search scored 61% against 53% for search alone. Honest on limits: a wrong note carries into every session, and concurrent agents overwrote each other's work.
   Tags: `memory`, `context-engineering`, `evals`
 

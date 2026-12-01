@@ -6,7 +6,7 @@
 
 ## Practitioner sources
 
-- 🟢 **[Changing the game: Using agentic AI to secure infrastructure code](https://cloud.google.com/blog/topics/systems/using-ai-agents-to-secure-google-infrastructure)** — Andrés Lagar-Cavilla, Stella Voutsina, Parthasarathy Ranganathan, 2026-09
+- **[Changing the game: Using agentic AI to secure infrastructure code](https://cloud.google.com/blog/topics/systems/using-ai-agents-to-secure-google-infrastructure)** — Andrés Lagar-Cavilla, Stella Voutsina, Parthasarathy Ranganathan, 2026-09
   Agentic security scanning runs on every change before submit, with a triage agent at over 92% precision and threat models kept local to each codebase (false positives down to 3% in some cases). It advises separate harnesses, rules and context for development, scanning and triage agents to avoid bias, and it reports no recall or fix-acceptance data.
   Tags: `security`, `code-review`, `verification`
 

@@ -8,7 +8,7 @@ Founder of HumanLayer, now a member of technical staff at Factory. Wrote 12-fact
 
 ## Best pieces
 
-- 🟢 **[12-Factor Agents](https://github.com/humanlayer/12-factor-agents)** — Dex Horthy, 2025-03
+- **[12-Factor Agents](https://github.com/humanlayer/12-factor-agents)** — Dex Horthy, 2025-03
   Twelve principles for LLM software good enough for production customers, written after the 12-factor app. Among them: own your prompts, own your context window, small focused agents, and make the agent a stateless reducer over its event history.
   Tags: `agent-design`, `context-engineering`, `foundational`
 

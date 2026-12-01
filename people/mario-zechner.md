@@ -9,7 +9,7 @@ Built [Pi](https://github.com/earendil-works/pi), a minimal open-source coding a
 
 ## Best pieces
 
-- 🟢 **[What I learned building an opinionated and minimal coding agent](https://mariozechner.at/posts/2025-11-30-pi-coding-agent/)** — Mario Zechner, 2025-11
+- **[What I learned building an opinionated and minimal coding agent](https://mariozechner.at/posts/2025-11-30-pi-coding-agent/)** — Mario Zechner, 2025-11
   The design notes for Pi. It ships four tools (read, write, edit, bash), and its system prompt plus tool definitions come in under 1,000 tokens, because frontier models already know what a coding agent is. No built-in to-dos or plan mode, since both added state that confused models, and no permission prompts, since it treats the read-execute-network combination as unsolvable. Zechner ran Terminal-Bench 2.0 with five trials per task and submitted the results to the leaderboard.
   Tags: `harnesses`, `minimal-agent`, `context-engineering`
 

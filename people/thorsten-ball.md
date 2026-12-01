@@ -8,7 +8,7 @@ Engineer at Amp. Writes plainly about building agents and about day-to-day agent
 
 ## Best pieces
 
-- 🟢 **[How to Build an Agent](https://ampcode.com/how-to-build-an-agent)** — Thorsten Ball, 2025-04
+- **[How to Build an Agent](https://ampcode.com/how-to-build-an-agent)** — Thorsten Ball, 2025-04
   A working code-editing agent in Go in under 400 lines, with three tools (read_file, list_files, edit_file). The point is that an agent is an LLM, a loop and enough tokens, and the rest is elbow grease.
   Tags: `harnesses`, `minimal-agent`, `tutorial`
 

@@ -42,9 +42,7 @@ If the piece has a strong byline from a hands-on engineer at the company in ques
      Tags: `harnesses`, `evals`, `org-rollout` (optional, free-form)
    ```
 
-3. Mark **must-reads** with a 🟢 prefix. Reserve this for pieces where, if a peer hasn't read them, they're missing fundamental shape of the field. Aim for ≤3 must-reads per file.
-
-4. If you're adding a new `orgs/<name>.md` or `people/<slug>.md` file, copy the structure from an existing one. Keep the header section short.
+3. If you're adding a new `orgs/<name>.md` or `people/<slug>.md` file, copy the structure from an existing one. Keep the header section short.
 
 ## How to flag a resource
 

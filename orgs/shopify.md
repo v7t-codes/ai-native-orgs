@@ -8,7 +8,7 @@
 
 ### Culture and policy
 
-- 🟢 **["Reflexive AI usage is now a baseline expectation at Shopify"](https://x.com/tobi/status/1909251946235437514)** — Tobi Lütke (CEO), 2025-04
+- **["Reflexive AI usage is now a baseline expectation at Shopify"](https://x.com/tobi/status/1909251946235437514)** — Tobi Lütke (CEO), 2025-04
   The memo. Reframed review, hiring, and headcount: managers asking for new human talent must explain why the job can't be done by AI. AI usage added to performance and peer review.
   Tags: `org-rollout`, `culture`, `hiring`
 
@@ -20,7 +20,7 @@
 
 See also: [Harnesses](../topics/harnesses.md), [Org-wide personal agents](../topics/orgwide-personal-agents.md)
 
-- 🟢 **[Under the River](https://shopify.engineering/under-the-river)** — Burke Libbey, Javier Moreno (River credited as co-author), 2026-05
+- **[Under the River](https://shopify.engineering/under-the-river)** — Burke Libbey, Javier Moreno (River credited as co-author), 2026-05
   The architecture of River, which coauthors one in eight merged PRs across Shopify: each session is a durable, append-only event log in Postgres, while the harness and sandbox are disposable. New agent products ship as Nix-built "profiles" on the Aquifer platform, and River works only in public channels, so patterns seen in its sessions feed back into its skills, prompts and defaults.
   Tags: `harnesses`, `personal-agents`, `architecture`
 
@@ -28,7 +28,7 @@ See also: [Harnesses](../topics/harnesses.md), [Org-wide personal agents](../top
 
 See also: [Legacy modernization](../topics/legacy-modernization.md), [Evals and QA](../topics/evals-qa.md)
 
-- 🟢 **[How we rebuilt the Shopify app in 12 weeks](https://shopify.engineering/shopify-app-rebuild)** — Remi Vanhee, 2026-11
+- **[How we rebuilt the Shopify app in 12 weeks](https://shopify.engineering/shopify-app-rebuild)** — Remi Vanhee, 2026-11
   About 30 engineers in pairs rewrote a 300+ screen app in 12 weeks, after first building the feedback infrastructure: headless business logic and a CLI that loads screens in milliseconds. Spec-driven development failed because the specs went stale, so the running legacy app became the spec, and an agent turned each day's review comments into skill updates; Android P50 launch time fell from 1.71s to 0.87s.
   Tags: `legacy-modernization`, `verification`, `mobile`
 

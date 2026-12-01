@@ -6,7 +6,7 @@
 
 ## Practitioner sources
 
-- 🟢 **[Beyond AI Coding Agents: How We Built Augment's Software Factory](https://www.augmentcode.com/blog/beyond-ai-coding-agents-how-we-built-augments-software-factory)** — Akshay Utture, 2026-09
+- **[Beyond AI Coding Agents: How We Built Augment's Software Factory](https://www.augmentcode.com/blog/beyond-ai-coding-agents-how-we-built-augments-software-factory)** — Akshay Utture, 2026-09
   Seven agents cover the path from project to incident (Project Builder through Incident Investigator), deployed in the order the bottlenecks showed up, and human touchpoints per PR fell from roughly 10-15 to three. Median time to merge went from 11.2h to 3.1h and 14-day reverts from 1.9% to 0.4%, and the author frames it as a longitudinal case study with the Opus 4.5 rollout as a confounder.
   Tags: `software-factory`, `metrics`, `human-gates`
 

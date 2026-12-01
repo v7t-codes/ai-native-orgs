@@ -8,7 +8,7 @@ Applied scientist (ex-Amazon). Writes deeply on ML systems, evals, and the opera
 
 ## Best pieces
 
-- 🟢 **[Evaluating the Effectiveness of LLM-Evaluators (LLM-as-Judge)](https://eugeneyan.com/writing/llm-evaluators/)** — Eugene Yan
+- **[Evaluating the Effectiveness of LLM-Evaluators (LLM-as-Judge)](https://eugeneyan.com/writing/llm-evaluators/)** — Eugene Yan
   Drawing from two dozen papers — when to use direct scoring vs. pairwise comparisons, correlation vs. classification metrics, LLM APIs vs. finetuned evaluators. The reference for "should I trust an LLM to grade my LLM?"
   Tags: `evals`, `meta-eval`, `llm-as-judge`
 

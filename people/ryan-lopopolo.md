@@ -7,7 +7,7 @@ Member of technical staff at OpenAI (Frontier and Symphony). Wrote OpenAI's harn
 
 ## Best pieces
 
-- 🟢 **[Harness engineering: leveraging Codex in an agent-first world](https://openai.com/index/harness-engineering/)** — Ryan Lopopolo, 2026-02
+- **[Harness engineering: leveraging Codex in an agent-first world](https://openai.com/index/harness-engineering/)** — Ryan Lopopolo, 2026-02
   The 5-month internal experiment: about 1M lines of code in a beta product, with 0% manually written source and 0% manual review. Harness engineering here means designing the constraints, feedback loops, documentation structure, linting and observability that let agents work reliably at that scale.
   Tags: `harnesses`, `codex`, `practitioner-bylined`
 

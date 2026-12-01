@@ -8,9 +8,9 @@ Founding member of OpenAI, ex-Tesla AI lead, prolific solo educator. Posts techn
 
 ## Best pieces
 
-- 🟢 **["80% agent coding and 20% edits+touchups"](https://x.com/karpathy/status/2015883857489522876)** — Andrej Karpathy, 2026-01
+- **["80% agent coding and 20% edits+touchups"](https://x.com/karpathy/status/2015883857489522876)** — Andrej Karpathy, 2026-01
   The cultural inflection. Went from ~80% manual+autocomplete in November to ~80% agent coding by late January. *"Easily the biggest change to my basic coding workflow in 2 decades of programming."* The thread spawned a derivative CLAUDE.md repo (forrestchang/andrej-karpathy-skills) that hit 100K+ stars.
-  Tags: `cultural-inflection`, `claude-code`, `must-read`
+  Tags: `cultural-inflection`, `claude-code`
 
 - **[nanochat](https://github.com/karpathy/nanochat)** — Karpathy, GitHub
   Minimal, from-scratch full-stack training/inference pipeline of a ChatGPT clone in a single repo. The codebase he's been doing his agent-coding experiments in.

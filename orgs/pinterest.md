@@ -6,7 +6,7 @@
 
 ## Practitioner sources
 
-- 🟢 **[How Pinterest Improved Analytics Agent Compliance with Loop Engineering](https://medium.com/pinterest-engineering/how-pinterest-improved-analytics-agent-compliance-with-loop-engineering-d3c52d0abaa2)** — Skyler Zheng et al., 2026-11
+- **[How Pinterest Improved Analytics Agent Compliance with Loop Engineering](https://medium.com/pinterest-engineering/how-pinterest-improved-analytics-agent-compliance-with-loop-engineering-d3c52d0abaa2)** — Skyler Zheng et al., 2026-11
   An automated loop that tunes an internal agent's prompts, skills and tools, with paired required and skip test suites, a regression guard, an anti-overfitting critic and a shrinking edit budget. Each fresh session gets a structured handoff, and the first run reached 89.3%, but most of the gain came from the first change and 10.3% of cases flipped verdict between runs.
   Tags: `evals`, `self-improvement`, `memory`
 

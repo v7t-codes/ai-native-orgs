@@ -8,7 +8,7 @@ Engineering writer. Runs *The Pragmatic Engineer* — one of the largest enginee
 
 ## Best pieces
 
-- 🟢 **[When AI writes almost all code, what happens to software engineering?](https://newsletter.pragmaticengineer.com/p/when-ai-writes-almost-all-code-what)** — Gergely Orosz, 2026-01
+- **[When AI writes almost all code, what happens to software engineering?](https://newsletter.pragmaticengineer.com/p/when-ai-writes-almost-all-code-what)** — Gergely Orosz, 2026-01
   Personal account from his winter break — building features for *The Pragmatic Engineer* with AI agents (subscriptions, admin panel). Notes the inflection point and what changes for engineering managers. References the "100% of code contributed by Cherny was AI-written" data point.
   Tags: `engineering-management`, `velocity`, `practitioner-bylined`
 

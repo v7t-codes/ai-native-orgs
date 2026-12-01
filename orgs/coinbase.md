@@ -4,7 +4,7 @@
 
 ## Practitioner sources
 
-- 🟢 **[Building enterprise AI agents at Coinbase: engineering for trust, scale, and repeatability](https://www.coinbase.com/blog/building-enterprise-AI-agents-at-Coinbase)** — Coinbase Engineering
+- **[Building enterprise AI agents at Coinbase: engineering for trust, scale, and repeatability](https://www.coinbase.com/blog/building-enterprise-AI-agents-at-Coinbase)** — Coinbase Engineering
   How they built the internal agent platform — trust, scale, repeatability primitives. The eng-bylined post most teams should read first.
   Tags: `org-rollout`, `personal-agents`, `architecture`
 

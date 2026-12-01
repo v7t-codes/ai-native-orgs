@@ -8,9 +8,9 @@
 
 ### Minions
 
-- 🟢 **[Minions: Stripe's one-shot, end-to-end coding agents](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents)** — Alistair Gray (Stripe), 2026-02
+- **[Minions: Stripe's one-shot, end-to-end coding agents](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents)** — Alistair Gray (Stripe), 2026-02
   The official engineering blog post. Mechanism: agents pick well-scoped tasks from a queue, plan → code → tests → PR end-to-end, humans review before merge. Built on a Goose fork, customized for Stripe's LLM infra.
-  Tags: `harnesses`, `pr-workflow`, `metrics`, `must-read`
+  Tags: `harnesses`, `pr-workflow`, `metrics`
 
 - **[Minions Part 2](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2)** — Stripe Engineering
   The follow-up post — what they learned operating Minions in production, what they changed, what they'd do differently.
@@ -28,7 +28,7 @@
 
 See also: [Harnesses](../topics/harnesses.md), [Legacy modernization](../topics/legacy-modernization.md), [Org-wide personal agents](../topics/orgwide-personal-agents.md)
 
-- 🟢 **[Stripe's Payment Method Factory: Orchestrating agents for repeated, custom integrations](https://stripe.dev/blog/stripes-payment-method-factory-orchestrating-agents-for-repeated-custom-integrations)** — David Dunne, Xenofon Vourliotis, Sai Samant, 2026-09
+- **[Stripe's Payment Method Factory: Orchestrating agents for repeated, custom integrations](https://stripe.dev/blog/stripes-payment-method-factory-orchestrating-agents-for-repeated-custom-integrations)** — David Dunne, Xenofon Vourliotis, Sai Samant, 2026-09
   The factory cut payment-method integration timelines from up to six months to 2-6 weeks, and in a bake-off vanilla Claude Code took about 20 days of engineering effort where the reusable prompts took 4. An observer agent reads the implementing agent's transcript to harden prompts, and coordination moved into code after an LLM orchestrator proved slow, expensive and unreliable ("predictable coordination is better implemented in code").
   Tags: `harnesses`, `integrations`, `orchestration`
 

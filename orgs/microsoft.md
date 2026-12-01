@@ -6,11 +6,11 @@
 
 ## Practitioner sources
 
-- 🟢 **[Ten Months with Copilot Coding Agent in dotnet/runtime](https://devblogs.microsoft.com/dotnet/ten-months-with-cca-in-dotnet-runtime/)** — Stephen Toub, 2026-03
+- **[Ten Months with Copilot Coding Agent in dotnet/runtime](https://devblogs.microsoft.com/dotnet/ten-months-with-cca-in-dotnet-runtime/)** — Stephen Toub, 2026-03
   Agent PRs measured against human baselines in the same repo: 535 of 878 merged (67.9%) against 87.1% for Microsoft engineers, with reverts at 0.6% against 0.8% (a gap the author calls not statistically meaningful). Adding an instruction file and unblocking NuGet feeds in the firewall moved success from 38.1% to 69%, and merged agent PRs drew more review comments (16.5 against 12.4).
   Tags: `metrics`, `pr-workflow`, `baselines`
 
-- 🟢 **[Adoption and Impact of Command-Line AI Coding Agents: A Study of Microsoft's Early 2026 Rollout of Claude Code and GitHub Copilot CLI](https://arxiv.org/abs/2607.01418)** — Emerson Murphy-Hill, Jenna Butler, Alexandra Savelieva, 2026-07
+- **[Adoption and Impact of Command-Line AI Coding Agents: A Study of Microsoft's Early 2026 Rollout of Claude Code and GitHub Copilot CLI](https://arxiv.org/abs/2607.01418)** — Emerson Murphy-Hill, Jenna Butler, Alexandra Savelieva, 2026-07
   A rare in-company causal measurement: adopters merged 24% more PRs (95% CI +14.5% to +33.7%) under a synthetic-control model, and a placebo test came out at -1.1%. Adoption spread socially: the odds of first use rose 216% when more than a quarter of skip-level peers used the tool, and 82% when the direct manager did.
   Tags: `adoption`, `metrics`, `research`
 

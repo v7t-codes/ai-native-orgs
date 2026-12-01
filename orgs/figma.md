@@ -6,7 +6,7 @@
 
 ## Practitioner sources
 
-- 🟢 **[How Figma stays ahead of vulnerabilities with agents](https://www.figma.com/blog/how-figma-stays-ahead-of-vulnerabilities-with-agents/)** — Rohan Sharma, Liam Buchan, Dave Martin, 2026-07
+- **[How Figma stays ahead of vulnerabilities with agents](https://www.figma.com/blog/how-figma-stays-ahead-of-vulnerabilities-with-agents/)** — Rohan Sharma, Liam Buchan, Dave Martin, 2026-07
   One 99-line security policy built from 68 precedents works as the threat model for agents at code generation (hooks), PR review and repo-wide audits. On 66 real vulnerabilities that had escaped human review the combined catch rate was 75.8%, and hooks steered agents more reliably than the same guidance in AGENTS.md.
   Tags: `security`, `code-review`, `hooks`
 

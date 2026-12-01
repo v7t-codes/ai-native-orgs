@@ -6,7 +6,7 @@
 
 ## Practitioner sources
 
-- 🟢 **[On-Policy Distillation](https://thinkingmachines.ai/blog/on-policy-distillation/)** — Kevin Lu with others at Thinking Machines, 2025-10
+- **[On-Policy Distillation](https://thinkingmachines.ai/blog/on-policy-distillation/)** — Kevin Lu with others at Thinking Machines, 2025-10
   The student samples its own rollouts and a teacher grades every token, which gives RL's on-policy benefit with SFT's dense signal. Beyond the math result, the personalization experiment matters for companies: fine-tuning Qwen3-8B on internal documents lowered instruction-following at every data mix tried, and on-policy distillation from the earlier model recovered it, a pattern for keeping a model current.
   Tags: `post-training`, `distillation`, `continual-learning`
 

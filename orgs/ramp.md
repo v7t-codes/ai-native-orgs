@@ -8,11 +8,11 @@ Ramp is interesting because they treat AI-native engineering as a research org a
 
 ## Practitioner sources
 
-- 🟢 **[Latent Briefing: Efficient Memory Sharing for Multi-Agent Systems via KV Cache Compaction](https://x.com/RampLabs/status/2042660310851449223)** — Ben Geist (Ramp Labs), 2026-04
+- **[Latent Briefing: Efficient Memory Sharing for Multi-Agent Systems via KV Cache Compaction](https://x.com/RampLabs/status/2042660310851449223)** — Ben Geist (Ramp Labs), 2026-04
   Three modifications on the AM Compaction Framework: task-guided query vectors, shared global token selection, MAD-normalized thresholding. Real numbers — 49% median token savings on 32k–100k token docs, 65% reduction in worker token consumption, ~1.7s overhead vs 30s for vanilla AM. Honest about limits (single benchmark, orchestrator variance).
   Tags: `harnesses`, `multi-agent`, `kv-cache`, `research`
 
-- 🟢 **[We Built Every Employee at Ramp Their Own AI Coworker](https://x.com/sebgoddijn/status/2042285915435937816)** — Seb Goddijn, 2026-04
+- **[We Built Every Employee at Ramp Their Own AI Coworker](https://x.com/sebgoddijn/status/2042285915435937816)** — Seb Goddijn, 2026-04
   Why Ramp built Glass after reaching 99% adoption of AI tools and finding most people stuck on setup. One Okta sign-in connects every internal tool on day one. Skills are shared through Dojo, a marketplace of 350+ skills that are Git-backed, versioned and reviewed like code, and a recommender called Sensei picks the five most useful for a new hire's role and tools. A pipeline updates each user's memory every 24 hours from past sessions and connected tools. Ramp's main lesson is that the people who got the most value installed a skill on day one and got a result straight away, more than those who attended training.
   Tags: `skills`, `adoption`, `memory`, `org-rollout`
 

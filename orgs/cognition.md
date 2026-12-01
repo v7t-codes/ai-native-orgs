@@ -6,7 +6,7 @@
 
 ## Practitioner sources
 
-- 🟢 **[Multi-Agents: What's Actually Working](https://cognition.com/blog/multi-agents-working)** — Walden Yan, 2026-04
+- **[Multi-Agents: What's Actually Working](https://cognition.com/blog/multi-agents-working)** — Walden Yan, 2026-04
   The author's follow-up to "Don't Build Multi-Agents": multi-agent setups now work when writes stay single-threaded and the extra agents add intelligence, as a clean-context reviewer, a smarter model consulted for planning, or manager-child delegation. Devin Review catches about 2 bugs per PR (58% severe), while parallel writer swarms still see little real adoption and parent agents still wrongly assume they share state with their children.
   Tags: `multi-agent`, `code-review`, `harnesses`
 

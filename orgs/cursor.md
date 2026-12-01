@@ -10,7 +10,7 @@
 
 See also: [Harnesses](../topics/harnesses.md), [Reliability](../topics/reliability.md)
 
-- 🟢 **[Cursor agents can now control their own computers](https://cursor.com/blog/agent-computer-use)** — Cursor team, 2026-02
+- **[Cursor agents can now control their own computers](https://cursor.com/blog/agent-computer-use)** — Cursor team, 2026-02
   The launch of Cloud Agents with computer use — agents in their own VMs, building/testing/recording video proof, producing merge-ready PRs. The 35% internal-PR number is the headline.
   Tags: `harnesses`, `pr-workflow`, `cloud-agents`
 

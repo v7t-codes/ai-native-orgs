@@ -10,9 +10,9 @@
 
 See also: [Harnesses](../topics/harnesses.md), [Code review](../topics/code-review.md), [SDLC and coding](../topics/sdlc-coding.md)
 
-- 🟢 **[Harness engineering: leveraging Codex in an agent-first world](https://openai.com/index/harness-engineering/)** — Ryan Lopopolo (OpenAI), 2026-02
+- **[Harness engineering: leveraging Codex in an agent-first world](https://openai.com/index/harness-engineering/)** — Ryan Lopopolo (OpenAI), 2026-02
   The 5-month internal experiment: ~1M lines of code, beta product, **0% manually-written source code, 0% manual review**. The discipline they call "harness engineering" — designing the constraints, feedback loops, docs structures, linting, observability, and lifecycle management that lets agents operate reliably at scale. Engineer-bylined and concrete.
-  Tags: `harnesses`, `codex`, `practitioner-bylined`, `must-read`
+  Tags: `harnesses`, `codex`, `practitioner-bylined`
 
 - **[Extreme Harness Engineering for Token Billionaires (Latent Space)](https://www.latent.space/p/harness-eng)** — Ryan Lopopolo (OpenAI Frontier & Symphony), interviewed by Latent Space
   The longer-form interview version: 1M LOC, 1B tokens/day, 0% human code, 0% human review. The numbers and the failure modes that *did* surface despite the engineering.

@@ -6,7 +6,7 @@
 
 ## Practitioner sources
 
-- 🟢 **[Running a Software Factory Efficiently at Uber Scale](https://www.uber.com/us/en/blog/efficient-software-factory/)** — Uday Kiran Medisetty, 2026-08
+- **[Running a Software Factory Efficiently at Uber Scale](https://www.uber.com/us/en/blog/efficient-software-factory/)** — Uday Kiran Medisetty, 2026-08
   Uber splits agent spend into terms that multiply together and holds the model fixed to see what its own changes saved: cost per session fell 52% from the June peak. The levers are named: a cheaper default subagent model, auto-compaction at 400k tokens, a Medium reasoning default, a 1h prompt cache, and loading tools on demand through CLI and tool search (preloading MCP schemas cost 50-70k tokens with 100+ tools).
   Tags: `cost`, `metrics`, `harnesses`
 

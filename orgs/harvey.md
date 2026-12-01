@@ -6,11 +6,11 @@
 
 ## Practitioner sources
 
-- 🟢 **[Training a Legal Agent With Applied Compute](https://www.harvey.ai/blog/training-a-legal-agent-with-applied-compute)** — Niko Grupen, Julio Pereyra, Gabe Pereyra, Rhythm Garg, Jacob Phillips, Raymond Feng, 2026-06
+- **[Training a Legal Agent With Applied Compute](https://www.harvey.ai/blog/training-a-legal-agent-with-applied-compute)** — Niko Grupen, Julio Pereyra, Gabe Pereyra, Rhythm Garg, Jacob Phillips, Raymond Feng, 2026-06
   The order of work is the lesson: check the grader first (GPT-5 Mini and Sonnet stayed above 97% agreement with a frontier-model consensus), batch rubric criteria per grader call (40x cheaper at 16 criteria), fix the harness (cap tool output, repair malformed calls, add compaction because about 10% of base rollouts hit the context limit), then run full-parameter RL. The trained model learned to always write the deliverable, stop rounding figures and cite source documents, and used far fewer tool calls (104 to 42 on one shown task).
   Tags: `post-training`, `rl`, `graders`, `harnesses`
 
-- 🟢 **[Post-Training RLM Agents for End-to-End M&A Diligence](https://www.harvey.ai/blog/post-training-rlm-agents-for-m-and-a-diligence)** — Niko Grupen, Julio Pereyra, Gabe Pereyra, Charlie O'Neill, Mudith Jayasekara, Aaron Ellis-Bloor, Jonathon Liu, Matthew Blau, 2026-09
+- **[Post-Training RLM Agents for End-to-End M&A Diligence](https://www.harvey.ai/blog/post-training-rlm-agents-for-m-and-a-diligence)** — Niko Grupen, Julio Pereyra, Gabe Pereyra, Charlie O'Neill, Mudith Jayasekara, Aaron Ellis-Bloor, Jonathon Liu, Matthew Blau, 2026-09
   Data rooms hold up to 5,000 documents and 80M tokens, and in a standard tool loop no run read more than 1% of one. An RLM harness loads the room into a Python REPL and has a root agent hand bounded slices to subagents, which raised mean pass rate from 23.3% to 62.4% across seven models. Claude Code (Opus 5) scored 24.6% and Codex 12.0%, and in the traces both stopped reading early and never spawned subagents. RL on a Qwen3.5 orchestrator inside the harness then went from 29.9% to 63.0%.
   Tags: `harnesses`, `long-context`, `post-training`
 

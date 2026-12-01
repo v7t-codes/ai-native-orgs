@@ -15,7 +15,7 @@
 
 ### Spec-driven development in practice
 
-- 🟢 **[Asana — Spec-driven development: The Good Parts - and what we learned after three months](https://asana.com/inside-asana/spec-driven-development)** — Walter Li, Rohan Batra, 2026-09
+- **[Asana — Spec-driven development: The Good Parts - and what we learned after three months](https://asana.com/inside-asana/spec-driven-development)** — Walter Li, Rohan Batra, 2026-09
   Engineers built an internal /spec-driven harness (spec and ship commands, a state machine, state in the repo) and ran it for three months. PRs per week rose 38% for 7 engineers over four months (uncontrolled) and the explicit revert rate was 1.2% against 1.66% for other PRs, while specs drifted and reviewing agent-drafted research sometimes took hours.
   Tags: `spec-driven`, `harnesses`, `metrics`, `lessons`
 

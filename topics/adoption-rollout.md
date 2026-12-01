@@ -17,7 +17,7 @@
 
 ### First-person rollout accounts
 
-- 🟢 **[Intercom (Fin) — 2x – nine months later: We did it](https://ideas.fin.ai/p/2x-nine-months-later)** — Darragh Curran, 2026-04
+- **[Intercom (Fin) — 2x – nine months later: We did it](https://ideas.fin.ai/p/2x-nine-months-later)** — Darragh Curran, 2026-04
   Intercom set one metric (merged PRs divided by all R&D headcount, "from IC engineers to VP of product design") and hit 2x in nine months. It reports the side effects next to the win: 93.6% of PRs agent-driven, 19.2% auto-approved with no human reviewer, defect backlog down 54%, and static-analysis code quality falling as AI use grew, with only an early sign of recovery.
   Tags: `org-rollout`, `metrics`, `code-quality`
 
@@ -33,7 +33,7 @@
   A concrete example of enforcing agent rules mechanically: a PreToolUse hook blocks raw `gh pr create` unless the create-pr skill ran, another hook blocks edits to merged PR branches, and a weekly GitHub Action fact-checks every CLAUDE.md. 13 plugins and 100+ skills ship to Macs through JAMF.
   Tags: `hooks`, `enforcement`, `skills`
 
-- 🟢 **[Trail of Bits — How we made Trail of Bits AI-native (so far)](https://blog.trailofbits.com/2026/03/31/how-we-made-trail-of-bits-ai-native-so-far/)** — Dan Guido, 2026-03
+- **[Trail of Bits — How we made Trail of Bits AI-native (so far)](https://blog.trailofbits.com/2026/03/31/how-we-made-trail-of-bits-ai-native-so-far/)** — Dan Guido, 2026-03
   A playbook from a security firm where about 5% of staff were on board a year earlier: an AI handbook with approved tools and data rules, a role-specific maturity matrix, public and internal skills repos (94 plugins, 201 skills), sandboxes by default and Jamf-enforced package cooldowns. Auditors went from about 15 to about 200 bugs a week on engagements where scope allows.
   Tags: `org-rollout`, `security`, `skills`
 
@@ -81,7 +81,7 @@
 
 ### Measured against a baseline
 
-- 🟢 **[Microsoft — Adoption and Impact of Command-Line AI Coding Agents: A Study of Microsoft's Early 2026 Rollout of Claude Code and GitHub Copilot CLI](https://arxiv.org/abs/2607.01418)** — Emerson Murphy-Hill, Jenna Butler, Alexandra Savelieva, 2026-07
+- **[Microsoft — Adoption and Impact of Command-Line AI Coding Agents: A Study of Microsoft's Early 2026 Rollout of Claude Code and GitHub Copilot CLI](https://arxiv.org/abs/2607.01418)** — Emerson Murphy-Hill, Jenna Butler, Alexandra Savelieva, 2026-07
   A measured rollout across tens of thousands of engineers: adopters merged 24% more PRs (95% CI +14.5% to +33.7%), with a placebo test near zero. Use spread through people: the odds of first use were 216% higher when over a quarter of skip-level peers used the tool and 82% higher when the direct manager did.
   Tags: `org-rollout`, `measurement`, `research`
 

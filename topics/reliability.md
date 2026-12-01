@@ -6,11 +6,11 @@
 
 ### Observability and incident management
 
-- 🟢 **[Lorin Hochstein — Lots of AI SRE, no AI Incident Management](https://surfingcomplexity.blog/2026/02/14/lots-of-ai-sre-no-ai-incident-management/)** — Lorin Hochstein, 2026-02
+- **[Lorin Hochstein — Lots of AI SRE, no AI Incident Management](https://surfingcomplexity.blog/2026/02/14/lots-of-ai-sre-no-ai-incident-management/)** — Lorin Hochstein, 2026-02
   The missing critical voice. Argues current "AI for SRE" tools (PagerDuty, Datadog Bits, incident.io, Azure, Rootly, Cleric, Resolve.ai) help with detection and remediation, not with the messy human-coordinated work of incident management. The "common ground" framing is the right lens.
   Tags: `ai-sre`, `incident-management`, `practitioner-bylined`
 
-- 🟢 **[Charity Majors — Honeycomb 10 Year Manifesto](https://www.honeycomb.io/blog/honeycomb-10-year-manifesto-part-1)** — Charity Majors
+- **[Charity Majors — Honeycomb 10 Year Manifesto](https://www.honeycomb.io/blog/honeycomb-10-year-manifesto-part-1)** — Charity Majors
   Observability principles applied to a decade of running production. The argument for high-cardinality, observability-driven debugging holds doubly for agent systems.
   Tags: `observability`, `engineering-culture`
 
@@ -24,7 +24,7 @@
 
 ### Agents on call: triage, diagnosis and fixes
 
-- 🟢 **[Ramp — How we built OCA, our AI on-call assistant](https://builders.ramp.com/post/how-we-built-oca-our-ai-on-call-assistant)** — Richard Marmorstein, Austin Ray, 2026-09
+- **[Ramp — How we built OCA, our AI on-call assistant](https://builders.ramp.com/post/how-we-built-oca-our-ai-on-call-assistant)** — Richard Marmorstein, Austin Ray, 2026-09
   An incident agent built from Claude Code or Codex in a monorepo checkout and run on Temporal. It assisted 575 of 1,220 merged incident-fix PRs in four weeks and was rated helpful 90% of the time; hooks that demanded proof of compliance caused retry loops, and the memory layer did not move ratings, though it sped up investigations.
   Tags: `ai-sre`, `on-call`, `hooks`, `memory`
 

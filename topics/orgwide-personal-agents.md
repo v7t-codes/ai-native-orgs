@@ -18,11 +18,11 @@ This is the rollout problem most non-AI-native orgs face. The eng questions: how
 - See individual org pages above
 - **[Karpathy — autoresearch](https://github.com/karpathy/autoresearch)** — practical example of how a single person builds their own internal agent stack
 
-- 🟢 **[Shopify — Under the River](https://shopify.engineering/under-the-river)** — Burke Libbey, Javier Moreno, 2026-05
+- **[Shopify — Under the River](https://shopify.engineering/under-the-river)** — Burke Libbey, Javier Moreno, 2026-05
   The architecture of Shopify's internal agent: each session is a durable, append-only event log in Postgres while the harness and sandbox are disposable, and new agent products ship as Nix-built "profiles" on the Aquifer platform. River takes no DMs and works only in the open, so its sessions feed back into skills and prompts; in 30 days it ran 59,918 sessions in 5,170 Slack channels and coauthored one in eight merged PRs across Shopify.
   Tags: `internal-agent`, `architecture`, `slack`
 
-- 🟢 **[Stripe — Meet Stripe's Knowledge AI Platform](https://stripe.dev/blog/meet-stripes-knowledge-ai-platform)** — Anna Mason, Sharadh Krishnamurthy, Anupam Upadhyay, 2026-07
+- **[Stripe — Meet Stripe's Knowledge AI Platform](https://stripe.dev/blog/meet-stripes-knowledge-ai-platform)** — Anna Mason, Sharadh Krishnamurthy, Anupam Upadhyay, 2026-07
   Kai reached 83% weekly active use, including nearly all of GTM, with 1,000+ skills and tools and 5,000+ data-analysis sessions a day, built on LangChain deepagents with a per-session sandbox. The useful part is what failed first: a no-code builder produced 4,000+ agents of uneven quality that were hard to maintain, and coding agents for non-engineers raised security concerns and burdened code-quality teams.
   Tags: `internal-agent`, `skills`, `non-engineers`
 
